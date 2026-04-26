@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="header">
+    <h2>👥 User Management</h2>
+    <button class="add-btn" onclick="openModal()">+ Add New</button>
+  </div>
+
+  <div class="table-box">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Password</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Nandini Bhoi</td><td>kbtug23280@kbtcoe.org</td><td>******</td><td><button class="delete">🗑</button></td></tr>
+        <tr><td>2</td><td>Vaishnavi Bhagat</td><td>kbtug23270@kbtcoe.org</td><td>******</td><td><button class="delete">🗑</button></td></tr>
+        <tr><td>3</td><td>Rutuja Bhusal</td><td>kbtug23257@kbtcoe.org</td><td>******</td><td><button class="delete">🗑</button></td></tr>
+        <tr><td>4</td><td>Dhanashri Gangurde</td><td>kbtug23321@kbtcoe.org</td><td>******</td><td><button class="delete">🗑</button></td></tr>
+        <tr><td>5</td><td>Khushi Bharati</td><td>kbtug23282@kbtcoe.org</td><td>******</td><td><button class="delete">🗑</button></td></tr>
+        <tr><td>6</td><td>Divya Karegaonkar</td><td>kbtug23280@kbtcoe.org</td><td>******</td><td><button class="delete">🗑</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <span>Add New User</span>
+      <button onclick="closeModal()">✖</button>
+    </div>
+
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <input type="password" placeholder="Password">
+
+    <button class="save">✔ Save User</button>
+  </div>
+</div>
+
+<script>
+function openModal() {
+  document.getElementById("modal").style.display = "flex";
+}
+function closeModal() {
+  document.getElementById("modal").style.display = "none";
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>
