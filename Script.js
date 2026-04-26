@@ -1,30 +1,28 @@
-function addUser() {
-  const name = document.getElementById("name").value;
-  const email = document.getElementById("email").value;
-  const password = document.getElementById("password").value;
-
-  if (!name || !email || !password) {
-    alert("Fill all fields");
-    return;
+// Bar Chart
+new Chart(document.getElementById("barChart"), {
+  type: "bar",
+  data: {
+    labels: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+    datasets: [{
+      data: [10,15,8,18,12,20,16],
+      borderRadius: 8
+    }]
+  },
+  options: {
+    plugins: { legend: { display: false } },
+    scales: { y: { beginAtZero: true } }
   }
+});
 
-  const table = document.getElementById("userTable");
-  const rowCount = table.rows.length + 1;
-
-  const row = document.createElement("tr");
-
-  row.innerHTML = `
-    <td>${rowCount}</td>
-    <td>${name}</td>
-    <td>${email}</td>
-    <td>******</td>
-    <td><button onclick="this.closest('tr').remove()">🗑</button></td>
-  `;
-
-  table.appendChild(row);
-
-  // clear form
-  document.getElementById("name").value = "";
-  document.getElementById("email").value = "";
-  document.getElementById("password").value = "";
-}
+// Circle Chart
+new Chart(document.getElementById("circleChart"), {
+  type: "doughnut",
+  data: {
+    datasets: [{
+      data: [75,25]
+    }]
+  },
+  options: {
+    plugins: { legend: { display: false } }
+  }
+});
